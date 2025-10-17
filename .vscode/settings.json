@@ -1,0 +1,8 @@
+{
+  // Habilita o Deno no workspace e configura import map local da função.
+  "deno.enable": true,
+  "deno.importMap": "supabase/functions/email-confirmacao/deno.json",
+  "deno.unstable": true,
+  "deno.enablePaths": ["supabase/functions"],
+  "deno.lint": true
+}
